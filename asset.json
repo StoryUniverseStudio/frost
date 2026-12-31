@@ -1,23 +1,20 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "frost",
   "title": "Frost",
   "description": "Freezer frost for Blender and Cycles, soft and white or icy and hard, with tiny crystals that catch the light.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/frost",
-  "tags": [
-    "cold",
-    "freezer",
-    "frost",
-    "ice",
-    "white",
-    "winter"
-  ],
+  "tags": ["cold", "freezer", "frost", "ice", "white", "winter"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Frost", "kind": "material", "file": "Frost.blend", "attributes": ["cavity"]},
+      {"name": "Hard frost", "kind": "material", "file": "Frost.blend", "attributes": ["cavity"]}
+    ]
   }
 }
